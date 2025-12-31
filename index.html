@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Design</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+</head>
+<body>
+    <section class="header">
+<nav>
+    <img src="eduford_img/logo.png"> 
+    <div class="nav-links" id="navLinks">
+<i class="fa fa-times" onclick="hideMenu()"></i>
+
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Course</a></li>
+            <li><a href="">Blog</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
+    </div>
+   <i class="fa fa-bars" onclick="showMenu()" ></i>
+
+</nav>
+
+<section class="text">
+<h1>World Biggest University</h1>
+
+<p>Making website is now one of the easiest thing in the world.
+    you just need to learn <br/>Html,css,jsvascript and Reactjs and you are good to go.</p>
+    <a href="" class="hero-btn">Visit Us to know more</a>
+</section>
+
+    </section>
+
+    <section class="course">
+    <h1>Course We offer</h1>
+    <p>Like WEBDEVELOPMENT,FULL STACK DEVELOPER,DIGITAL MARKETING</p>
+<div class="row">
+
+    <div class="course-col">
+        <h1>Web Development</h1>
+        <p>Web development involves creating, building, and maintaining websites or web applications. 
+            It encompasses both frontend (client-side) and backend (server-side) technologies, 
+            each playing a vital role in delivering seamless and functional web experiences.</p>
+    </div>
+<div class="course-col">
+    <h1>Full stack Developer</h1>
+    <p>Including results for full stack development which technologies used in software development.
+Do you want results only for fullstackdeveloper which technoliges used in software development?
+
+A full-stack developer can work in any level of development, which ranges from user interface
+ implementation in HTML, CSS, and JavaScript to server-side logic along with databases involving technologies 
+ like Node.js, Express.js, MySQL, or even MongoDB.</p>
+</div>
+
+<div class="course-col">
+<h1>Digital marketing</h1>
+<p>
+    Including results for full stack development which technologies used in software development.
+Do you want results only for fullstackdeveloper which technoliges used in software development?
+
+
+</p>
+</div>
+
+</div>
+
+</section> 
+    <script>
+        let navLinks=document.getElementById("navLinks");
+
+        function showMenu() {
+            navLinks.style.right="0"
+            
+        }
+        function hideMenu() {
+            navLinks.style.right="-200px"
+        }
+    </script>
+</body>
+</html>
